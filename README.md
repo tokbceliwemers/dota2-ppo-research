@@ -4,6 +4,8 @@ Local-only research tooling for a Dota 2 Shadow Fiend agent that learns a
 controlled 1v1 matchup. It is not a public-match, ranked, or unattended
 deployment bot.
 [![the overview of the play](https://github.com/tokbceliwemers/dota2-ppo-research/blob/main/overview.png)](https://github.com/tokbceliwemers/dota2-ppo-research/blob/main/overview.png)
+
+![the YouTube link](https://youtu.be/SuUcpjt-F-U?si=cAk27ZIRx-Kx4A6_) 
 ## Current status — honest scope
 
 The project is in **Stage 3**. It has a locally instrumented Shadow Fiend lane
